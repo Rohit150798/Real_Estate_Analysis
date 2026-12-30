@@ -1,0 +1,101 @@
+Property_ID,Property_Name,City,Location_Details,Price,Area_sqft,Bedrooms,Bathrooms,Owner_Name,Contact
+101,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+102,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+103,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+104,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+105,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+106,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+107,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+108,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+109,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+110,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+110,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+112,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+113,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+114,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+115,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+116,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+117,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+118,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+119,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+120,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+121,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+122,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+123,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+134,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+125,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+126,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+127,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+128,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+129,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+130,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+131,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+132,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+133,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+134,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+135,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+136,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+137,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+138,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+139,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+140,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+141,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+142,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+143,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+144,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+145,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+146,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+147,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+148,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+149,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+150,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+151,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+152,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+153,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+154,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+155,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+156,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+157,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+158,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+159,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+160,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+161,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+162,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+163,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+164,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+165,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+166,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+167,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+168,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+169,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+170,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+171,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+172,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+173,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+174,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+175,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+176,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+177,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+178,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+185,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+180,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+181,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+182,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+183,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+184,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+185,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+186,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+187,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+188,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+189,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+190,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
+191,Green Heights,Mumbai,Andheri East - Mumbai,12500000.0,850.0,2,2,Rahul Mehta,9876543210.0
+192,Sunrise Apartments,Mumbai,Borivali West - Mumbai,9800000.0,720.0,2,2,Anita Sharma,9898989898.0
+193,Lake View Residency,Bangalore,Whitefield - Bangalore,8500000.0,900.0,3,2,Ramesh Kumar,9123456789.0
+194,City Center Homes,Delhi,Saket - Delhi,11000000.0,880.0,3,2,Neha Verma,9988776655.0
+195,Elite Towers,Pune,Hinjewadi - Pune,,950.0,3,3,Amit Joshi,9090909090.0
+196,Palm Residency,Bangalore,Electronic City - Bangalore,7200000.0,800.0,2,2,,9345678901.0
+197,Urban Nest,Hyderabad,Gachibowli - Hyderabad,6700000.0,,2,2,Suresh Reddy,9012345678.0
+198,Silver Oaks,Chennai,Velachery - Chennai,7900000.0,870.0,3,2,Divya Iyer,9556677889.0
+199,Skyline Villas,Pune,Baner - Pune,13500000.0,1200.0,4,3,Manoj Patil,9887766554.0
+200,Metro Homes,Delhi,Dwarka - Delhi,6500000.0,700.0,2,2,Raj Singh,
